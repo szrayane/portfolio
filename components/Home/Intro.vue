@@ -1,32 +1,96 @@
 <template>
-  <div class="space-y-6">
-    <NuxtImg src="/avatar.png" alt="Fayaz Ahmed"
-      class="ring-2 border ring-gray-200 border-gray-300 dark:ring-white/10 dark:border-gray-800 hover:ring-4 transition-all duration-300 bg-gray-200 dark:bg-gray-900 rounded-full h-12 w-12 sm:h-16 sm:w-16"
-      sizes="48px sm:64px" placeholder format="webp" />
-    <h1 class="text-xl font-bold tracking-tight text-gray-800 dark:text-gray-100">
-      Hello!
+  <div class="text-center bg-lightBg dark:bg-black min-h-screen px-4">
+    <!-- Foto -->
+<NuxtImg
+  src="/avatar2.jpeg"
+  alt="Rayane Silva de Souza"
+  width="112"
+  height="112"
+  quality="100"
+  format="webp"
+  class="ring-2 border ring-gray-200 border-gray-300 dark:ring-white/10 dark:border-gray-800 hover:ring-4 transition-all duration-300 bg-gray-200 dark:bg-gray-900 rounded-full mx-auto object-cover"
+  priority
+/>
+
+<!-- Nome com gradiente animado -->
+    <h1 class="text-2xl md:text-3xl font-bold mt-4 text-lightText dark:text-white">
+      Hi, I'm 
+      <span class="gradient-text">Rayane</span> 👋
     </h1>
-    <p class="text-gray-900 dark:text-gray-400">
-      I'm Fayaz, I work as a software, product engineer and designer from
-      Bengaluru, India. I specialize in building web applications and sites
-      using Javascript, React, Vue &amp; Node. I've procrastinated building this
-      website for years but finally it's here, I've carved out my own little
-      nook on the internet to share my silly experiments, nifty projects, and
-      thoughts (mostly about tech and design).
+
+    <!-- Descrição compacta com espaçamento -->
+    <p class="text-lightText dark:text-white text-xs md:text-sm mt-4">
+      I am a Systems Analysis and Development student passionate about technology and problem-solving 💻✨.
+      I completed an intensive Java-focused bootcamp, where I worked on real-world projects using
+      Spring Boot, REST APIs, unit testing, and database integration.
     </p>
-    <p class="text-gray-900 dark:text-gray-400">
-      By day, I'm a Fullstack Developer at
-      <a href="https://headshotpro.com" target="_blank" class="underline">Headshotpro</a>, and
-      by night (and weekends), I'm busy tinkering with some random tool or app
-      that I am building.
+
+    <p class="text-lightText dark:text-white text-xs md:text-sm mt-4">
+      I have experience with Java, C#, Python, SQL, MySQL, Git, GitHub, Docker, and
+      Machine Learning concepts. I also have an intermediate level of English and I’m continuously
+      improving my communication and technical vocabulary.
     </p>
+
+    <!-- Seção de Experiência -->
+    <section class="mt-20 text-left max-w-4xl mx-auto">
+      <h2 class="text-xl md:text-2xl font-bold text-lightText dark:text-white mb-6">Experience</h2>
+
+      <!-- Experiência PagBank -->
+      <div class="mb-6">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between">
+          <h3 class="text-xl md:text-2xl font-bold text-lightText dark:text-white">PagBank</h3>
+          <span class="text-lightText-subtle dark:text-gray-400 md:text-sm">August 2024 – February 2025</span>
+        </div>
+        <p class="mt-3 text-lightText dark:text-white text-xs md:text-sm">
+          I worked as a back-end developer in Java, integrating APIs, optimizing performance, and contributing to accessibility improvements and responsive design.
+        </p>
+        <ul class="mt-3 text-lightText-subtle dark:text-gray-400 list-disc list-inside space-y-1 text-xs md:text-sm">
+          <li>I implemented unit tests and code reviews to maintain code quality.</li>
+          <li>Participated in Agile sprints and collaborated with cross-functional teams.</li>
+          <li>Improved app performance and reduced load times by optimizing assets.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Seção de Tecnologias -->
+    <section class="mt-20">
+      <h2 class="text-xl md:text-2xl font-bold text-lightText dark:text-white text-center mb-8">Technologies & Skills</h2>
+
+      <div class="flex flex-wrap justify-center gap-4">
+        <span class="skill-badge">Java</span>
+        <span class="skill-badge">C#</span>
+        <span class="skill-badge">Python</span>
+        <span class="skill-badge">SQL</span>
+        <span class="skill-badge">MySQL</span>
+        <span class="skill-badge">Git</span>
+        <span class="skill-badge">GitHub</span>
+        <span class="skill-badge">Docker</span>
+        <span class="skill-badge">Spring Boot</span>
+        <span class="skill-badge">Machine Learning</span>
+      </div>
+    </section>
   </div>
 </template>
 
 <script setup>
-useSeoMeta({
-  title: "Fayaz Ahmed",
-  description:
-    "I'm Fayaz, your friendly neighborhood software, product engineer and designer from Bengaluru, India. I specialize in building web applications and sites using Javascript, React, Vue & Node.",
-});
 </script>
+
+<style scoped>
+.gradient-text {
+  background: linear-gradient(90deg, #14b8a6, #06b6d4, #3b82f6, #8b5cf6, #14b8a6);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradient-animation 3s linear infinite;
+  font-weight: 900;
+}
+
+@keyframes gradient-animation {
+  0% { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+
+.skill-badge {
+  @apply inline-block px-4 py-2 rounded-full bg-teal-500 text-white font-semibold text-sm transition-transform duration-300 hover:scale-105;
+}
+</style>
