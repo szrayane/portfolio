@@ -1,53 +1,35 @@
-[<img src="https://github.com/user-attachments/assets/60e89805-26fd-4074-8ced-447fb148c7e6">](http://supersaas.dev?ref=github)
+# Portfolio de Rayane Souza
 
+Meu portfólio pessoal, criado para mostrar meus projetos como desenvolvedora.
 
-# Zooper
+## Funcionalidades
 
-Zooper is a beautiful personal portfolio template for developers, programmers, freelancers and designers.
+- Blog completo 📝  
+- CMS pronto para uso 🚀  
+- Super rápido ⚡  
+- SEO otimizado 📈  
+- Totalmente responsivo 📱  
+- Modo escuro 🌗  
+- Destaque de sintaxe para códigos 🌈  
+- Links para redes sociais 🔗  
+- Playground de código 🎮  
+- Sistema de bookmarks 📑  
 
-![Zooper template home preview](https://zooper.pages.dev/preview.jpg)
+---
 
+## Tecnologias Usadas
 
-## Features
+- Nuxt JS  
+- Tailwind CSS  
+- Vue.js  
+- Nuxt Content Module  
+- Shiki JS ES  
 
-Full features blog 📝.
-CMS ready 🚀.
-Super fast ⚡.
-SEO friendly 📈.
-Fully responsive 📱.
-Dark mode 🌗.
-Syntax highlighting 🌈.
-Social media links 🔗.
-Code preview playground 🎮.
-Uses page 🧑‍💻
-Bookmarks 📑.
+---
 
-## Roadmap
+## Como Rodar o Projeto
 
-Comments
-Tags
-Categories
-Pagination
-Sitemap
-RSS feeds
-Search
-Likes
+1. Clone este repositório:
 
-## Tech Stack
-
-1. Nuxt JS
-2. Tailwind CSS
-3. Vue
-4. Nuxt Content Module
-5. Shiki JS ES
-
-## Installation
-
-1. `git clone` this repo or click on `Use this template` button.
-2. `cd` into the project directory.
-3. Run `yarn install` to install the dependencies.
-4. Run `yarn dev` to start the development server.
-
-## Contributing
-
-Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
+```bash
+git clone https://github.com/szrayane/portfolio.git
