@@ -1,8 +1,8 @@
 {
-  "name": "PI - Student Finance",
+  "name": "PI — Controle Financeiro",
   "url": "https://github.com/szrayane/PI-student-finance",
   "description": "Sistema de controle financeiro voltado para estudantes.",
-  "status": "Done",
+  "status": "Concluído",
   "opensource": true,
   "thumbnail": "/github.png"
 }

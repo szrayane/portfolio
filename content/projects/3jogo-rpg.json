@@ -1,8 +1,8 @@
 {
-  "name": "Jogo RPG",
+  "name": "RPG de Texto",
   "url": "https://github.com/szrayane/jogo_rpg",
   "description": "Jogo RPG simples desenvolvido para prática de lógica.",
-  "status": "Done",
+  "status": "Concluído",
   "opensource": true,
   "thumbnail": "/github.png"
 }

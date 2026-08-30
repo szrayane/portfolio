@@ -1,6 +1,6 @@
 <template>
   <div>
-    <h2 class="uppercase text-xs font-semibold text-gray-400 mb-4">FIND ME ON</h2>
+    <h2 class="uppercase text-xs font-semibold text-gray-400 mb-4">ME ENCONTRE EM</h2>
     <div class="space-y-5">
       <NuxtLink
         v-for="link in links"
@@ -33,6 +33,6 @@ const links = [
     name: "Linkedin",
     url: "https://www.linkedin.com/in/rayane-souza-dev/",
     icon: "mdi:linkedin",
-  }
+  },
 ];
 </script>

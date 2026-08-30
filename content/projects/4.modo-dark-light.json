@@ -1,8 +1,8 @@
 {
-  "name": "Modo Dark / Light",
+  "name": "Modo claro / escuro",
   "url": "https://github.com/szrayane/modo_dark_ligth",
   "description": "Implementação de alternância entre modo claro e escuro.",
-  "status": "Done",
+  "status": "Concluído",
   "opensource": true,
   "thumbnail": "/github.png"
 }

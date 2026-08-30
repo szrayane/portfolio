@@ -1,5 +1,6 @@
 export default defineNuxtConfig({
-  devtools: { enabled: true },
+  compatibilityDate: '2024-04-03',
+  devtools: { enabled: false },
 
   modules: [
     '@nuxt/ui',
@@ -16,7 +17,8 @@ export default defineNuxtConfig({
     '@fontsource/inter/600.css',
     '@fontsource/inter/700.css',
     '@fontsource/inter/800.css',
-    '@fontsource/inter/900.css'
+    '@fontsource/inter/900.css',
+    '~/assets/css/os.css'
   ],
 
   ui: {
@@ -28,23 +30,22 @@ export default defineNuxtConfig({
     pageTransition: false,
     head: {
       htmlAttrs: {
-        lang: 'en',
+        lang: 'pt-BR',
         class: 'h-full'
       },
       bodyAttrs: {
-        class: 'antialiased bg-gray-50 dark:bg-black min-h-screen'
+        class: 'antialiased bg-[#0a0a0f] min-h-screen'
       },
       link: [
         {
           rel: 'icon',
           type: 'image/png',
           sizes: '32x32',
-          href: '/icon.jpg'
+          href: '/favicon.png'
         },
         {
-          rel: 'preload',
-          as: 'image',
-          href: '/avatar2.jpeg'
+          rel: 'apple-touch-icon',
+          href: '/favicon.png'
         }
       ]
     }
@@ -54,5 +55,9 @@ export default defineNuxtConfig({
     highlight: {
       theme: 'github-dark'
     }
+  },
+
+  runtimeConfig: {
+    groqApiKey: process.env.GROQ_API_KEY || ''
   }
 })

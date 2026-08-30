@@ -2,7 +2,7 @@
   <section class="mt-16 px-4 max-w-4xl mx-auto">
     <!-- Título da seção -->
     <h2 class="text-xl md:text-2xl font-bold text-lightText dark:text-white mb-6">
-      Projects
+      Projetos
     </h2>
 
     <ul class="space-y-3">
@@ -24,13 +24,14 @@
 import { Icon } from '@iconify/vue'
 
 const projects = [
-  { name: "PI - Student Finance", url: "https://github.com/szrayane/PI-student-finance", icon: "mdi:github" },
-  { name: "Jogo Número Secreto", url: "https://github.com/szrayane/jogo-numero-secreto", icon: "mdi:github" },
+  { name: "CineRay — Ticket Challenge", url: "https://ticket-challenge.vercel.app", icon: "lucide:ticket" },
+  { name: "PI — Controle Financeiro", url: "https://github.com/szrayane/PI-student-finance", icon: "mdi:github" },
+  { name: "Jogo do Número Secreto", url: "https://github.com/szrayane/jogo-numero-secreto", icon: "mdi:github" },
   { name: "Amigo Secreto", url: "https://github.com/szrayane/amigo-secreto", icon: "mdi:github" },
-  { name: "PI - Sistema de Cadastro", url: "https://github.com/szrayane/PI-SistemaCadastro", icon: "mdi:github" },
+  { name: "PI — Sistema de Cadastro", url: "https://github.com/szrayane/PI-SistemaCadastro", icon: "mdi:github" },
   { name: "Sistema de Chamados", url: "https://github.com/szrayane/sistema-chamados", icon: "mdi:github" },
-  { name: "Jogo RPG", url: "https://github.com/szrayane/jogo_rpg", icon: "mdi:github" },
-  { name: "Modo Dark/Light", url: "https://github.com/szrayane/modo_dark_ligth", icon: "mdi:github" },
+  { name: "RPG de Texto", url: "https://github.com/szrayane/jogo_rpg", icon: "mdi:github" },
+  { name: "Modo claro / escuro", url: "https://github.com/szrayane/modo_dark_ligth", icon: "mdi:github" },
 ]
 </script>
 

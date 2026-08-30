@@ -11,7 +11,7 @@
         <div class="flex items-center w-full">
           <UButton
             @click="tab = 'preview'"
-            label="Preview"
+            label="Prévia"
             variant="soft"
             color="white"
             size="xs"
@@ -20,7 +20,7 @@
           />
           <UButton
             @click="tab = 'code'"
-            label="Code"
+            label="Código"
             variant="soft"
             color="white"
             size="xs"
@@ -30,7 +30,7 @@
           <UButton
             v-if="showUsageTab"
             @click="tab = 'usage'"
-            label="Usage"
+            label="Uso"
             variant="soft"
             color="white"
             size="xs"
@@ -40,7 +40,7 @@
           <UButton
             v-if="showCreditTab"
             @click="tab = 'credit'"
-            label="Credits"
+            label="Créditos"
             variant="soft"
             color="white"
             size="xs"

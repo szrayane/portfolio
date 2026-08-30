@@ -14,47 +14,61 @@
 
 <!-- Nome com gradiente animado -->
     <h1 class="text-2xl md:text-3xl font-bold mt-4 text-lightText dark:text-white">
-      Hi, I'm 
+      Oi, eu sou a
       <span class="gradient-text">Rayane</span> 👋
     </h1>
 
     <!-- Descrição compacta com espaçamento -->
     <p class="text-lightText dark:text-white text-xs md:text-sm mt-4">
-      I am a Systems Analysis and Development student passionate about technology and problem-solving 💻✨.
-      I completed an intensive Java-focused bootcamp, where I worked on real-world projects using
-      Spring Boot, REST APIs, unit testing, and database integration.
+      Sou estudante de Análise e Desenvolvimento de Sistemas, apaixonada por tecnologia e por resolver problemas 💻✨.
+      Fiz um bootcamp intensivo focado em Java, com projetos reais usando Spring Boot, APIs REST, testes unitários e integração com banco de dados.
     </p>
 
     <p class="text-lightText dark:text-white text-xs md:text-sm mt-4">
-      I have experience with Java, C#, Python, SQL, MySQL, Git, GitHub, Docker, and
-      Machine Learning concepts. I also have an intermediate level of English and I’m continuously
-      improving my communication and technical vocabulary.
+      Tenho experiência com Java, C#, Python, SQL, MySQL, Git, GitHub, Docker e
+      conceitos de Machine Learning. Também tenho inglês intermediário e sigo
+      melhorando a comunicação e o vocabulário técnico.
     </p>
 
     <!-- Seção de Experiência -->
     <section class="mt-20 text-left max-w-4xl mx-auto">
-      <h2 class="text-xl md:text-2xl font-bold text-lightText dark:text-white mb-6">Experience</h2>
+      <h2 class="text-xl md:text-2xl font-bold text-lightText dark:text-white mb-6">Experiência</h2>
 
       <!-- Experiência PagBank -->
       <div class="mb-6">
         <div class="flex flex-col md:flex-row md:items-center md:justify-between">
           <h3 class="text-xl md:text-2xl font-bold text-lightText dark:text-white">PagBank</h3>
-          <span class="text-lightText-subtle dark:text-gray-400 md:text-sm">August 2024 – February 2025</span>
+          <span class="text-lightText-subtle dark:text-gray-400 md:text-sm">Agosto de 2024 – Fevereiro de 2025</span>
         </div>
         <p class="mt-3 text-lightText dark:text-white text-xs md:text-sm">
-          I worked as a back-end developer in Java, integrating APIs, optimizing performance, and contributing to accessibility improvements and responsive design.
+          Atuei como desenvolvedora back-end em Java, integrando APIs, otimizando performance e contribuindo com melhorias de acessibilidade e design responsivo.
         </p>
         <ul class="mt-3 text-lightText-subtle dark:text-gray-400 list-disc list-inside space-y-1 text-xs md:text-sm">
-          <li>I implemented unit tests and code reviews to maintain code quality.</li>
-          <li>Participated in Agile sprints and collaborated with cross-functional teams.</li>
-          <li>Improved app performance and reduced load times by optimizing assets.</li>
+          <li>Implementei testes unitários e revisões de código para manter a qualidade.</li>
+          <li>Participei de sprints ágeis e colaborei com times multidisciplinares.</li>
+          <li>Melhorei o desempenho do app e reduzi o tempo de carregamento otimizando arquivos.</li>
+        </ul>
+      </div>
+
+      <div class="mb-6">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between">
+          <h3 class="text-xl md:text-2xl font-bold text-lightText dark:text-white">Bootcamp Java</h3>
+          <span class="text-lightText-subtle dark:text-gray-400 md:text-sm">Programa intensivo</span>
+        </div>
+        <p class="mt-3 text-lightText dark:text-white text-xs md:text-sm">
+          Bootcamp intensivo focado em Java, com projetos reais usando Spring Boot, APIs REST, testes unitários e integração com banco de dados.
+        </p>
+        <ul class="mt-3 text-lightText-subtle dark:text-gray-400 list-disc list-inside space-y-1 text-xs md:text-sm">
+          <li>Construí APIs REST com Spring Boot e integração com banco.</li>
+          <li>Escrevi testes unitários e pratiquei resolução de problemas de back-end.</li>
+          <li>Usei fluxos de Git com foco em qualidade de código.</li>
         </ul>
       </div>
     </section>
 
     <!-- Seção de Tecnologias -->
     <section class="mt-20">
-      <h2 class="text-xl md:text-2xl font-bold text-lightText dark:text-white text-center mb-8">Technologies & Skills</h2>
+      <h2 class="text-xl md:text-2xl font-bold text-lightText dark:text-white text-center mb-8">Tecnologias e habilidades</h2>
 
       <div class="flex flex-wrap justify-center gap-4">
         <span class="skill-badge">Java</span>

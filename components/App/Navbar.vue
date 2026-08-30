@@ -42,14 +42,14 @@ const headerRef = ref(null);
 const { styles } = useFixedHeader(headerRef);
 
 const items = [
-  { name: "Home", path: "/", icon: "solar:home-smile-outline" },
+  { name: "Início", path: "/", icon: "solar:home-smile-outline" },
   {
-    name: "Projects",
+    name: "Projetos",
     path: "/projects",
     icon: "solar:folder-with-files-outline",
   },
   {
-    name: "Bookmarks",
+    name: "Favoritos",
     path: "/bookmarks",
     icon: "", // vazio, não vai mostrar ícone
   },

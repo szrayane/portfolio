@@ -1,6 +1,6 @@
 <template>
   <main class="min-h-screen">
-    <AppHeader class="mb-12" title="Projects" :description="description" />
+    <AppHeader class="mb-12" title="Projetos" :description="description" />
     <div class="space-y-4">
       <AppProjectCard
         v-for="(project, id) in projects"
@@ -13,9 +13,9 @@
 
 <script setup>
 const description =
-  "I’ve worked on tons of little projects over the years but these are the ones that I’m most proud of. Many of them are open-source, so if you see something that piques your interest, check out the code and contribute if you have ideas for how it can be improved.";
+  "Ao longo dos anos fiz vários projetos, e estes são os que mais tenho orgulho. Muitos são de código aberto: se algo te interessar, veja o código e contribua se tiver ideias.";
 useSeoMeta({
-  title: "Projects | Rayane Souza",
+  title: "Projetos | Rayane Souza",
   description,
 });
 

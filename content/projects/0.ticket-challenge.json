@@ -1,0 +1,10 @@
+{
+  "name": "CineRay — Ticket Challenge",
+  "url": "https://ticket-challenge.vercel.app",
+  "description": "Plataforma de ingressos de cinema: mapa de assentos, reserva de 10 min, QR AES-256-GCM e validação na portaria. Destaque do portfólio.",
+  "status": "Destaque",
+  "opensource": true,
+  "thumbnail": "/github.png",
+  "featured": true,
+  "github": "https://github.com/szrayane/ticket_challenge"
+}
