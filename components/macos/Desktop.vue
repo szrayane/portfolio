@@ -34,6 +34,17 @@
 
     <Transition name="os-window">
       <div
+        v-if="windows.aurora.isOpen && !windows.aurora.isMinimized"
+        class="fixed"
+        :style="windowStyle('aurora')"
+        @pointerdown="focus('aurora')"
+      >
+        <MacosAuroraWindow />
+      </div>
+    </Transition>
+
+    <Transition name="os-window">
+      <div
         v-if="windows.cineray.isOpen && !windows.cineray.isMinimized"
         class="fixed"
         :style="windowStyle('cineray')"

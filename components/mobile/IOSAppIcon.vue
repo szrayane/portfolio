@@ -5,6 +5,10 @@
       <span class="ios-folder-body" />
     </span>
 
+    <span v-else-if="name === 'aurora'" class="ios-art">
+      <span class="ios-aurora-star">★</span>
+    </span>
+
     <span v-else-if="name === 'cineray'" class="ios-art">
       <span class="ios-ticket">
         <span class="ios-ticket-notch ios-ticket-notch--l" />
@@ -57,6 +61,6 @@
 
 <script setup lang="ts">
 defineProps<{
-  name: "portfolio" | "cineray" | "chat" | "resume" | "terminal" | "notes" | "github" | "linkedin" | "mail";
+  name: "portfolio" | "aurora" | "cineray" | "chat" | "resume" | "terminal" | "notes" | "github" | "linkedin" | "mail";
 }>();
 </script>

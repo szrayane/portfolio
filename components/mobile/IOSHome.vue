@@ -44,11 +44,12 @@
 import { personalInfo } from "~/data/portfolio";
 
 defineEmits<{
-  launch: [id: "portfolio" | "cineray" | "terminal" | "notes" | "chat" | "resume" | "mail"];
+  launch: [id: "portfolio" | "aurora" | "cineray" | "terminal" | "notes" | "chat" | "resume" | "mail"];
 }>();
 
 const apps = [
   { id: "portfolio" as const, label: "Arquivos" },
+  { id: "aurora" as const, label: "Aurora" },
   { id: "cineray" as const, label: "CineRay" },
   { id: "chat" as const, label: "Mensagens" },
   { id: "mail" as const, label: "E-mail" },
@@ -59,7 +60,7 @@ const apps = [
 
 const dockApps = [
   { id: "portfolio" as const, label: "Arquivos" },
-  { id: "cineray" as const, label: "CineRay" },
+  { id: "aurora" as const, label: "Aurora" },
   { id: "chat" as const, label: "Mensagens" },
   { id: "notes" as const, label: "Notas" },
 ];

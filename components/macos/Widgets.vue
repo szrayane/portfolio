@@ -9,11 +9,11 @@
     <button
       type="button"
       class="liquid-glass pointer-events-auto rounded-2xl p-4 text-left transition hover:bg-white/5"
-      @click="open('cineray')"
+      @click="open('aurora')"
     >
-      <p class="text-[11px] uppercase tracking-wide text-cyan-300">Destaque</p>
-      <p class="mt-1 text-sm font-semibold text-white">CineRay</p>
-      <p class="mt-1 text-[12px] text-white/55">Ticket Challenge · app no ar</p>
+      <p class="text-[11px] uppercase tracking-wide text-rose-300">Destaque</p>
+      <p class="mt-1 text-sm font-semibold text-white">Aurora World</p>
+      <p class="mt-1 text-[12px] text-white/55">Platformer 2D · jogo no ar</p>
     </button>
 
     <div class="liquid-glass rounded-2xl p-4">

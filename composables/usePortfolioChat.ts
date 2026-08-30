@@ -7,12 +7,13 @@ export interface ChatMessage {
 }
 
 const WELCOME =
-  "Oi! Sou a assistente do portfólio da Rayane. Pergunte sobre ela, o CineRay, a experiência ou o contato — ou toque numa opção abaixo.";
+  "Oi! Sou a assistente do portfólio da Rayane. Pergunte sobre ela, o Aurora World, o CineRay, a experiência ou o contato — ou toque numa opção abaixo.";
 
 export const CHAT_PROMPTS = [
   "Quem é a Rayane?",
   "O que mais destaca?",
   "Enviar o currículo",
+  "Fala do Aurora World",
   "Fala do CineRay",
   "Qual a experiência dela?",
   "Como falar com ela?",

@@ -107,9 +107,9 @@
 </template>
 
 <script setup lang="ts">
-import { cinerayShots, featuredProjects } from "~/data/portfolio";
+import { cinerayShots, getProject } from "~/data/portfolio";
 
-const project = featuredProjects[0];
+const project = getProject("CineRay");
 const activeShot = ref(0);
 
 const highlights = [

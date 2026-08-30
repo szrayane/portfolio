@@ -65,7 +65,7 @@
         <textarea
           v-model="input"
           rows="1"
-          placeholder="ex.: fala do CineRay…"
+          placeholder="ex.: fala do Aurora World…"
           class="max-h-24 min-h-[40px] flex-1 resize-none rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-sm text-white outline-none placeholder:text-white/30 focus:border-cyan-400/40"
           @keydown.enter.exact.prevent="send()"
         />

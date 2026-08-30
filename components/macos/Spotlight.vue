@@ -58,7 +58,8 @@ const query = ref("");
 const inputRef = ref<HTMLInputElement | null>(null);
 
 const items = [
-  { id: "cineray", label: "CineRay", hint: "Projeto em destaque", icon: "lucide:ticket", gradient: "from-fuchsia-400 to-violet-700", action: () => open("cineray") },
+  { id: "aurora", label: "Aurora World", hint: "Projeto em destaque · jogo no ar", icon: "lucide:gamepad-2", gradient: "from-rose-400 to-fuchsia-700", action: () => open("aurora") },
+  { id: "cineray", label: "CineRay", hint: "Ticket Challenge · app no ar", icon: "lucide:ticket", gradient: "from-fuchsia-400 to-violet-700", action: () => open("cineray") },
   { id: "chat", label: "Assistente", hint: "Perguntar sobre o portfólio", icon: "lucide:message-circle", gradient: "from-green-400 to-emerald-600", action: () => open("chat") },
   { id: "mail", label: "E-mail", hint: "Escrever para a Rayane", icon: "lucide:mail", gradient: "from-sky-400 to-blue-600", action: () => open("mail") },
   { id: "terminal", label: "Terminal", hint: "Abrir o terminal", icon: "lucide:terminal", gradient: "from-zinc-600 to-zinc-800", action: () => open("terminal") },

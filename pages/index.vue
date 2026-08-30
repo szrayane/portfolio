@@ -20,7 +20,7 @@ definePageMeta({
 useSeoMeta({
   title: "Rayane Souza — Portfólio",
   description:
-    "Portfólio interativo no estilo macOS. Desenvolvedora back-end com o CineRay, plataforma de ingressos de cinema feita para o Ticket Challenge.",
+    "Portfólio interativo no estilo macOS. Destaque: Aurora World, platformer 2D original. Também o CineRay, plataforma de ingressos de cinema.",
 });
 
 const isMobile = ref(false);

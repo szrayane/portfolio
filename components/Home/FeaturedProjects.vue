@@ -24,6 +24,7 @@
 import { Icon } from '@iconify/vue'
 
 const projects = [
+  { name: "Aurora World", url: "https://jogoauroraworld.vercel.app", icon: "lucide:gamepad-2" },
   { name: "CineRay — Ticket Challenge", url: "https://ticket-challenge.vercel.app", icon: "lucide:ticket" },
   { name: "PI — Controle Financeiro", url: "https://github.com/szrayane/PI-student-finance", icon: "mdi:github" },
   { name: "Jogo do Número Secreto", url: "https://github.com/szrayane/jogo-numero-secreto", icon: "mdi:github" },

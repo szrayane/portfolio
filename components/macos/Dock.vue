@@ -53,6 +53,14 @@ const items = [
     onClick: () => toggle("finder"),
   },
   {
+    id: "aurora",
+    label: "Aurora",
+    icon: "lucide:gamepad-2",
+    gradient: "bg-gradient-to-b from-rose-300 to-fuchsia-700",
+    windowId: "aurora" as WindowId,
+    onClick: () => toggle("aurora"),
+  },
+  {
     id: "cineray",
     label: "CineRay",
     icon: "lucide:ticket",

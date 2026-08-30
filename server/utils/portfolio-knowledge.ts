@@ -11,8 +11,9 @@ Fatos:
 - Bootcamp #ElasTech: sistema de abertura de chamados. Back-end Java/Spring Boot, autenticação, autorização, validação, testes e Swagger/OpenAPI.
 - Formação: Análise e Desenvolvimento de Sistemas no SENAC, desde ago/2023. Graduação em andamento. Sem data de conclusão.
 - Idiomas: português nativo, inglês intermediário.
-- Projeto em destaque: CineRay, plataforma de ingressos de cinema com React, Express e MySQL, reserva temporária de assento, TMDb, QR criptografado, Docker e GitHub Actions. App: https://ticket-challenge.vercel.app Código: https://github.com/szrayane/ticket_challenge
-- Destaques: CineRay no ar (Elite Dev 2026), trabalho em Java no PagBank, API do #ElasTech com autenticação e Swagger, e publicações reais com Docker, GitHub Actions, Vercel e Fly.io.
+- Projeto em destaque no Mac: Aurora World, platformer 2D original no browser (Vue 3, TypeScript, Canvas 2D, Web Audio). Mapa-mundo, pulo com altura variável, moedas, blocos, inimigos, quatro mundos (Bosque Rosa, Pico Gelado, Baía Aurora, Centro Neon). Jogo: https://jogoauroraworld.vercel.app Código: https://github.com/szrayane/jogo
+- Outro destaque: CineRay, plataforma de ingressos de cinema com React, Express e MySQL, reserva temporária de assento, TMDb, QR criptografado, Docker e GitHub Actions. App: https://ticket-challenge.vercel.app Código: https://github.com/szrayane/ticket_challenge
+- Destaques: Aurora World (jogo 2D original), CineRay no ar (Elite Dev 2026), trabalho em Java no PagBank, API do #ElasTech com autenticação e Swagger, e publicações reais com Docker, GitHub Actions, Vercel e Fly.io.
 - Outros projetos: API Pizzaria, Controle Financeiro, sistema de chamados, sistema de cadastro, Amigo Secreto, jogo do número secreto, RPG e modo claro/escuro.
 - Habilidades: Java, JavaScript, TypeScript, Python, SQL, Spring Boot, Node.js, Express, React, Vue, PostgreSQL, MySQL, SQLite, JUnit, Mockito, Jest, Git, Docker, Postman, Swagger, Scrum e Kanban.
 - Agora: aberta a estágios e vagas júnior de back-end ou full stack.
@@ -28,11 +29,11 @@ export function localPortfolioReply(message: string) {
   const text = normalize(message);
 
   if (!text.trim() || /(help|what can|commands|options|ajuda|o que voce|o que voce pode)/.test(text)) {
-    return "Posso falar da Rayane, dos destaques, do currículo, do PagBank, do CineRay ou de como falar com ela. É só perguntar.";
+    return "Posso falar da Rayane, dos destaques, do currículo, do PagBank, do Aurora World, do CineRay ou de como falar com ela. É só perguntar.";
   }
 
   if (/(highlight|stand out|why hire|diferencial|destaque)/.test(text)) {
-    return "O que mais chama atenção: o CineRay está no ar com reserva de assento e QR criptografado, ela entregou APIs Java no PagBank e no #ElasTech fez uma API com autenticação, testes e Swagger. Também publica de verdade com Docker e CI/CD.";
+    return "O que mais chama atenção no Mac é o Aurora World, um platformer 2D original em Vue e Canvas. Jogo: https://jogoauroraworld.vercel.app. O CineRay está no ar com reserva de assento e QR criptografado. Ela também entregou APIs Java no PagBank e no #ElasTech.";
   }
 
   if (/(resume|cv|curriculo|pdf)/.test(text)) {
@@ -44,11 +45,15 @@ export function localPortfolioReply(message: string) {
   }
 
   if (/(now|open to work|available|looking|junior|intern|disponivel|aberta|estagio|vaga)/.test(text)) {
-    return "Ela está aberta a estágios e vagas júnior de back-end ou full stack. Continua no SENAC e evoluindo o CineRay.";
+    return "Ela está aberta a estágios e vagas júnior de back-end ou full stack. Continua no SENAC e evoluindo o Aurora World e o CineRay.";
+  }
+
+  if (/(aurora|jogo|game|platformer|mario|canvas)/.test(text)) {
+    return "O Aurora World é o jogo em destaque no Mac: platformer 2D original em Vue 3, TypeScript e Canvas 2D. Tem mapa-mundo, quatro fases, física de pulo (coyote time, jump buffer) e controles no teclado e no toque. Jogo: https://jogoauroraworld.vercel.app Código: https://github.com/szrayane/jogo";
   }
 
   if (/(cineray|ticket|cinema|challenge)/.test(text)) {
-    return "O projeto em destaque é o CineRay, um app de ingressos de cinema com React, Express e MySQL. Tem reserva temporária de assento, QR criptografado e validação na portaria. App: https://ticket-challenge.vercel.app Código: https://github.com/szrayane/ticket_challenge";
+    return "O CineRay é um app de ingressos de cinema com React, Express e MySQL. Tem reserva temporária de assento, QR criptografado e validação na portaria. App: https://ticket-challenge.vercel.app Código: https://github.com/szrayane/ticket_challenge";
   }
 
   if (/(elastech|ticket desk|chamado|bootcamp)/.test(text)) {
@@ -60,7 +65,7 @@ export function localPortfolioReply(message: string) {
   }
 
   if (/(project|portfolio|built|made|projeto|portifolio)/.test(text)) {
-    return "O projeto principal é o CineRay. Ela também tem a API Pizzaria, o sistema de chamados do #ElasTech, o Controle Financeiro e alguns apps menores. Quer o CineRay ou o currículo?";
+    return "No Mac o destaque é o Aurora World, um platformer 2D original. O CineRay é a plataforma de ingressos. Ela também tem a API Pizzaria, o sistema de chamados do #ElasTech e o Controle Financeiro. Quer o jogo, o CineRay ou o currículo?";
   }
 
   if (/(skill|tech|stack|java|spring|language|habilidade|tecnolog)/.test(text)) {
@@ -72,8 +77,8 @@ export function localPortfolioReply(message: string) {
   }
 
   if (/(who|about|rayane|you|intro|quem|sobre)/.test(text)) {
-    return "Rayane Silva de Souza é desenvolvedora full stack em São Paulo. Estuda no SENAC, passou pelo PagBank e o projeto em destaque é o CineRay. O currículo está em /curriculo.pdf.";
+    return "Rayane Silva de Souza é desenvolvedora full stack em São Paulo. Estuda no SENAC, passou pelo PagBank e no Mac o destaque é o Aurora World. O currículo está em /curriculo.pdf.";
   }
 
-  return "Isso não está no portfólio. Pergunte sobre a Rayane, o currículo, o CineRay, o PagBank ou o contato.";
+  return "Isso não está no portfólio. Pergunte sobre a Rayane, o currículo, o Aurora World, o CineRay, o PagBank ou o contato.";
 }

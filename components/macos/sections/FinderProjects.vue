@@ -12,8 +12,18 @@
       :key="project.name"
       class="liquid-glass-light mb-6 overflow-hidden rounded-2xl"
     >
-      <div class="border-b border-white/10 bg-gradient-to-r from-cyan-400/15 via-fuchsia-500/10 to-transparent px-6 py-5">
-        <p class="font-mono text-[11px] uppercase tracking-[0.18em] text-cyan-300">
+      <div
+        class="border-b border-white/10 bg-gradient-to-r to-transparent px-6 py-5"
+        :class="
+          project.name === 'Aurora World'
+            ? 'from-rose-400/20 via-fuchsia-500/10'
+            : 'from-cyan-400/15 via-fuchsia-500/10'
+        "
+      >
+        <p
+          class="font-mono text-[11px] uppercase tracking-[0.18em]"
+          :class="project.name === 'Aurora World' ? 'text-rose-300' : 'text-cyan-300'"
+        >
           Estudo de caso {{ String(index + 1).padStart(2, "0") }}
         </p>
         <div class="mt-2 flex flex-wrap items-end justify-between gap-3">
@@ -29,7 +39,7 @@
               rel="noopener noreferrer"
               class="inline-flex items-center gap-1.5 rounded-full bg-cyan-300 px-3 py-1.5 text-xs font-semibold text-cyan-950 hover:bg-cyan-200"
             >
-              App no ar
+              {{ project.windowId === "aurora" ? "Jogar" : "App no ar" }}
               <Icon name="lucide:arrow-up-right" class="h-3.5 w-3.5" />
             </a>
             <a
@@ -42,9 +52,10 @@
               <Icon name="lucide:github" class="h-3.5 w-3.5" />
             </a>
             <button
+              v-if="project.windowId"
               type="button"
               class="inline-flex items-center gap-1.5 rounded-full border border-white/15 px-3 py-1.5 text-xs font-medium text-white hover:bg-white/10"
-              @click="$emit('openCineray')"
+              @click="$emit('openWindow', project.windowId)"
             >
               Abrir janela
             </button>
@@ -124,6 +135,6 @@
 import { additionalProjects, featuredProjects } from "~/data/portfolio";
 
 defineEmits<{
-  openCineray: [];
+  openWindow: [id: "aurora" | "cineray"];
 }>();
 </script>

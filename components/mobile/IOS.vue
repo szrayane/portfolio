@@ -16,6 +16,7 @@
             <div class="h-full overflow-y-auto px-5 py-4">
               <MacosSectionsFinderHero
                 v-if="open === 'portfolio'"
+                @open-aurora="open = 'aurora'"
                 @open-cineray="open = 'cineray'"
                 @open-chat="open = 'chat'"
               />
@@ -24,9 +25,10 @@
                 <MacosSectionsFinderAbout />
                 <MacosSectionsFinderExperience />
                 <MacosSectionsFinderEducation />
-                <MacosSectionsFinderProjects @open-cineray="open = 'cineray'" />
+                <MacosSectionsFinderProjects @open-window="open = $event" />
                 <MacosSectionsFinderContact />
               </div>
+              <MobileAuroraPanel v-else-if="open === 'aurora'" />
               <MobileCinerayPanel v-else-if="open === 'cineray'" />
               <MobileTerminalPanel v-else-if="open === 'terminal'" />
               <MobileNotesPanel v-else-if="open === 'notes'" />
@@ -47,12 +49,13 @@
 </template>
 
 <script setup lang="ts">
-type MobileAppId = "portfolio" | "cineray" | "terminal" | "notes" | "chat" | "resume" | "mail";
+type MobileAppId = "portfolio" | "aurora" | "cineray" | "terminal" | "notes" | "chat" | "resume" | "mail";
 
 const open = ref<MobileAppId | null>(null);
 
 const titles: Record<MobileAppId, string> = {
   portfolio: "Portfólio",
+  aurora: "Aurora World",
   cineray: "CineRay",
   terminal: "Terminal",
   notes: "Notas",

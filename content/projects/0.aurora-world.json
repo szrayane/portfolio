@@ -1,0 +1,10 @@
+{
+  "name": "Aurora World",
+  "url": "https://jogoauroraworld.vercel.app",
+  "description": "Platformer 2D original no browser: mapa-mundo, pulo com altura variável, moedas, inimigos e quatro fases. Destaque do Mac no portfólio.",
+  "status": "Destaque",
+  "opensource": true,
+  "thumbnail": "/github.png",
+  "featured": true,
+  "github": "https://github.com/szrayane/jogo"
+}

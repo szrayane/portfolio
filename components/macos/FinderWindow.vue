@@ -14,12 +14,16 @@
     </template>
     <div ref="contentRef" class="h-full overflow-y-auto px-6 py-8 md:px-10">
       <div class="mx-auto flex max-w-3xl flex-col gap-20">
-        <MacosSectionsFinderHero @open-cineray="open('cineray')" @open-chat="open('chat')" />
+        <MacosSectionsFinderHero
+          @open-aurora="open('aurora')"
+          @open-cineray="open('cineray')"
+          @open-chat="open('chat')"
+        />
         <MacosSectionsFinderHighlights />
         <MacosSectionsFinderAbout />
         <MacosSectionsFinderExperience />
         <MacosSectionsFinderEducation />
-        <MacosSectionsFinderProjects @open-cineray="open('cineray')" />
+        <MacosSectionsFinderProjects @open-window="open" />
         <MacosSectionsFinderContact />
       </div>
     </div>

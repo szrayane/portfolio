@@ -25,6 +25,13 @@ const { open } = useWindows();
 
 const icons = [
   {
+    id: "aurora",
+    label: "Aurora",
+    icon: "lucide:gamepad-2",
+    gradient: "bg-gradient-to-b from-rose-300 to-fuchsia-700",
+    onClick: () => open("aurora"),
+  },
+  {
     id: "cineray",
     label: "CineRay",
     icon: "lucide:ticket",

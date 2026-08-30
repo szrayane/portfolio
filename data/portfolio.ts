@@ -37,6 +37,33 @@ export const cinerayShots = [
   { src: "/cineray/portaria.png", label: "Portaria" },
 ];
 
+export const auroraWorlds = [
+  {
+    name: "Bosque Rosa",
+    blurb: "Sobe em zigue-zague e volta pro chão.",
+    scene: "from-rose-300 via-pink-500 to-fuchsia-900",
+    accent: "#FF8AD8",
+  },
+  {
+    name: "Pico Gelado",
+    blurb: "O gelo escorrega. Troca de lado pra subir.",
+    scene: "from-sky-100 via-cyan-400 to-blue-900",
+    accent: "#64D2FF",
+  },
+  {
+    name: "Baía Aurora",
+    blurb: "Cais dos dois lados. Embaixo só água.",
+    scene: "from-cyan-200 via-blue-500 to-indigo-950",
+    accent: "#0A84FF",
+  },
+  {
+    name: "Centro Neon",
+    blurb: "Terraços da cidade e volta pra rua.",
+    scene: "from-violet-300 via-fuchsia-600 to-slate-950",
+    accent: "#BF5AF2",
+  },
+];
+
 export const stats = [
   {
     label: "Foco",
@@ -45,8 +72,8 @@ export const stats = [
   },
   {
     label: "Destaque",
-    value: "CineRay",
-    detail: "Ticket Challenge · app no ar",
+    value: "Aurora World",
+    detail: "Platformer 2D · jogo no ar",
   },
   {
     label: "Experiência",
@@ -75,6 +102,14 @@ export const languageTags = [
 ];
 
 export const highlights = [
+  {
+    title: "Aurora World",
+    place: "Platformer 2D original · Vue · Canvas",
+    detail: "Mapa-mundo, pulo com altura variável, moedas, inimigos e quatro fases. Jogo original no browser, com teclado e toque.",
+    href: "https://jogoauroraworld.vercel.app",
+    icon: "lucide:gamepad-2",
+    tint: "#FF375F",
+  },
   {
     title: "CineRay no ar",
     place: "Ticket Challenge · Elite Dev 2026",
@@ -153,6 +188,7 @@ export interface PortfolioProject {
   live?: string;
   stats: string;
   featured: boolean;
+  windowId?: "aurora" | "cineray";
   caseStudy?: {
     problem: string;
     decisions: string[];
@@ -163,6 +199,32 @@ export interface PortfolioProject {
 
 export const projects: PortfolioProject[] = [
   {
+    name: "Aurora World",
+    tagline: "Platformer 2D original no browser",
+    description:
+      "Jogo de plataforma no espírito de Super Mario World: mapa-mundo, pulo com altura variável, moedas, blocos, inimigos que tomam stomp e um castelo no fim. Original — sem personagem, música nem asset da Nintendo.",
+    tech: ["Vue 3", "TypeScript", "Vite", "Canvas 2D", "Web Audio"],
+    github: "https://github.com/szrayane/jogo",
+    live: "https://jogoauroraworld.vercel.app",
+    stats: "4 mundos · coyote time · jump buffer · toque e teclado",
+    featured: true,
+    windowId: "aurora",
+    caseStudy: {
+      problem:
+        "Um platformer no browser costuma ficar solto ou parecer tutorial. Eu queria um jogo completo e original: overworld, fases com personalidade, física que responde e controles no celular — sem copiar asset de franquia.",
+      decisions: [
+        "Loop em TypeScript no Canvas 2D; Vue 3 só na HUD e nas telas.",
+        "Coyote time, jump buffer, pulo cortado e plataformas one-way pra o pulo parecer de console.",
+        "Tilemap, câmera, colisão AABB e entidades (moedas, blocos ?, inimigos, fruta).",
+        "Mapa-mundo com quatro regiões e progresso no localStorage.",
+        "SFX sintético no Web Audio e pad virtual no toque.",
+      ],
+      contribution:
+        "Desenhei e entreguei o jogo inteiro: física, fases, combate, áudio, save, teclado e toque. Feito para jogar no browser e mostrar engenharia de game loop no portfólio.",
+      evidence: "Jogo no ar · Vue 3 · Canvas 2D · 4 mundos · física de platformer",
+    },
+  },
+  {
     name: "CineRay",
     tagline: "Ticket Challenge · Elite Dev 2026",
     description:
@@ -172,6 +234,7 @@ export const projects: PortfolioProject[] = [
     live: "https://ticket-challenge.vercel.app",
     stats: "Mapa de assentos · reserva de 10 min · validação por QR · assentos ao vivo",
     featured: true,
+    windowId: "cineray",
     caseStudy: {
       problem:
         "Vender ingresso de cinema não é um formulário simples. Assento é recurso escasso, duas pessoas podem clicar no mesmo lugar e a porta precisa de um ingresso que não dá para forjar nem reusar na sessão errada.",
@@ -264,12 +327,18 @@ export const projects: PortfolioProject[] = [
 export const featuredProjects = projects.filter((project) => project.featured);
 export const additionalProjects = projects.filter((project) => !project.featured);
 
+export function getProject(name: string) {
+  const project = projects.find((item) => item.name === name);
+  if (!project) throw new Error(`Projeto não encontrado: ${name}`);
+  return project;
+}
+
 export const aboutCopy = {
   heading: "Como eu trabalho.",
   subheading: "Back-end primeiro, cabeça de produto, sistemas de verdade.",
   paragraphs: [
     "Sou estudante de Análise e Desenvolvimento de Sistemas no SENAC (desde 08/2023) e gosto de resolver problemas concretos: APIs, consistência de dados e fluxos que as pessoas realmente usam.",
-    "No PagBank trabalhei com back-end em Java, integração de APIs, testes e entrega ágil. No bootcamp #ElasTech fiz um sistema de chamados com autenticação e Swagger. O projeto em destaque, CineRay, é uma plataforma de ingressos com reserva de assento e QR criptografado.",
+    "No PagBank trabalhei com back-end em Java, integração de APIs, testes e entrega ágil. No bootcamp #ElasTech fiz um sistema de chamados com autenticação e Swagger. No Mac do portfólio o destaque é o Aurora World, um platformer 2D original. O CineRay continua como produto: ingressos com reserva de assento e QR criptografado.",
   ],
   fit: "Melhor encaixe: times de back-end ou full stack em que eu possa cuidar de APIs, dados e o caminho da ideia até o produto funcionando.",
 };

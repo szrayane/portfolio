@@ -53,7 +53,15 @@
         <div class="flex flex-wrap items-center justify-center gap-3 md:justify-start">
           <button
             type="button"
-            class="flex items-center gap-2 rounded-full bg-cyan-300 px-5 py-2.5 text-sm font-semibold text-cyan-950 transition-colors hover:bg-cyan-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-300"
+            class="flex items-center gap-2 rounded-full bg-rose-300 px-5 py-2.5 text-sm font-semibold text-rose-950 transition-colors hover:bg-rose-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-300"
+            @click="$emit('openAurora')"
+          >
+            Abrir Aurora World
+            <Icon name="lucide:gamepad-2" class="h-4 w-4" />
+          </button>
+          <button
+            type="button"
+            class="flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-white/10"
             @click="$emit('openCineray')"
           >
             Abrir CineRay
@@ -77,6 +85,7 @@
 import { personalInfo, stats } from "~/data/portfolio";
 
 defineEmits<{
+  openAurora: [];
   openCineray: [];
   openChat: [];
 }>();

@@ -43,6 +43,7 @@ import type { WindowId } from "~/composables/useWindows";
 const titles: Record<WindowId, string> = {
   finder: "Finder",
   terminal: "Terminal",
+  aurora: "Aurora World",
   cineray: "CineRay",
   chat: "Assistente",
   resume: "Visualização",

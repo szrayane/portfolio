@@ -1,4 +1,4 @@
-export type WindowId = "finder" | "terminal" | "cineray" | "chat" | "resume" | "mail";
+export type WindowId = "finder" | "terminal" | "aurora" | "cineray" | "chat" | "resume" | "mail";
 
 export interface WindowState {
   isOpen: boolean;
@@ -13,6 +13,7 @@ export interface WindowState {
 const DEFAULT_SIZES: Record<WindowId, { w: number; h: number }> = {
   finder: { w: 900, h: 700 },
   terminal: { w: 680, h: 420 },
+  aurora: { w: 980, h: 700 },
   cineray: { w: 920, h: 640 },
   chat: { w: 400, h: 520 },
   resume: { w: 760, h: 640 },
@@ -40,6 +41,15 @@ const windows = reactive<Record<WindowId, WindowState>>({
     preMaximize: null,
     zIndex: 11,
   },
+  aurora: {
+    isOpen: false,
+    isMinimized: false,
+    isMaximized: false,
+    position: { x: 140, y: 56 },
+    size: DEFAULT_SIZES.aurora,
+    preMaximize: null,
+    zIndex: 12,
+  },
   cineray: {
     isOpen: false,
     isMinimized: false,
@@ -47,7 +57,7 @@ const windows = reactive<Record<WindowId, WindowState>>({
     position: { x: 160, y: 70 },
     size: DEFAULT_SIZES.cineray,
     preMaximize: null,
-    zIndex: 12,
+    zIndex: 13,
   },
   chat: {
     isOpen: false,
@@ -56,7 +66,7 @@ const windows = reactive<Record<WindowId, WindowState>>({
     position: { x: 600, y: 60 },
     size: DEFAULT_SIZES.chat,
     preMaximize: null,
-    zIndex: 13,
+    zIndex: 14,
   },
   resume: {
     isOpen: false,
@@ -65,7 +75,7 @@ const windows = reactive<Record<WindowId, WindowState>>({
     position: { x: 180, y: 48 },
     size: DEFAULT_SIZES.resume,
     preMaximize: null,
-    zIndex: 14,
+    zIndex: 15,
   },
   mail: {
     isOpen: false,
@@ -74,11 +84,11 @@ const windows = reactive<Record<WindowId, WindowState>>({
     position: { x: 220, y: 80 },
     size: DEFAULT_SIZES.mail,
     preMaximize: null,
-    zIndex: 15,
+    zIndex: 16,
   },
 });
 
-let nextZ = 16;
+let nextZ = 17;
 let laidOut = false;
 
 export function useWindows() {
@@ -91,6 +101,7 @@ export function useWindows() {
     windows.finder.position = { x: (vw - finderW) / 2, y: 36 };
     windows.finder.size = { w: finderW, h: finderH };
     windows.terminal.position = { x: vw * 0.08, y: vh * 0.16 };
+    windows.aurora.position = { x: Math.max(24, vw * 0.08), y: vh * 0.08 };
     windows.cineray.position = { x: Math.max(24, vw * 0.1), y: vh * 0.1 };
     windows.chat.position = { x: Math.max(24, vw - 420), y: vh * 0.12 };
     windows.resume.position = { x: Math.max(40, vw * 0.18), y: 44 };

@@ -75,6 +75,7 @@ const commandList = [
   { name: "destaques" },
   { name: "experiencia" },
   { name: "projetos" },
+  { name: "aurora" },
   { name: "cineray" },
   { name: "habilidades" },
   { name: "contato" },
@@ -105,8 +106,18 @@ const commands: Record<string, () => string> = {
     projects.map((project) => `${project.name} — ${project.tagline}`).join("\n"),
   projects: () =>
     projects.map((project) => `${project.name} — ${project.tagline}`).join("\n"),
+  aurora: () => {
+    const project = projects.find((item) => item.name === "Aurora World")!;
+    return [
+      `${project.name} · ${project.tagline}`,
+      project.description,
+      `App    ${project.live}`,
+      `Código ${project.github}`,
+      project.stats,
+    ].join("\n");
+  },
   cineray: () => {
-    const project = projects[0];
+    const project = projects.find((item) => item.name === "CineRay")!;
     return [
       `${project.name} · ${project.tagline}`,
       project.description,
@@ -121,7 +132,7 @@ const commands: Record<string, () => string> = {
     `GitHub   ${personalInfo.github}\nLinkedIn ${personalInfo.linkedin}`,
   contact: () =>
     `GitHub   ${personalInfo.github}\nLinkedIn ${personalInfo.linkedin}`,
-  ls: () => additionalProjects.map((project) => project.name).join("  ") + "  CineRay",
+  ls: () => additionalProjects.map((project) => project.name).join("  ") + "  Aurora World  CineRay",
 };
 
 const execute = (raw: string) => {
@@ -131,7 +142,10 @@ const execute = (raw: string) => {
 
   if (value === "limpar" || value === "clear") {
     lines.value = [];
-  } else if (value === "abrir" || value === "open" || value === "open cineray" || value === "abrir cineray") {
+  } else if (value === "abrir" || value === "open" || value === "open aurora" || value === "abrir aurora") {
+    open("aurora");
+    lines.value.push({ type: "output", text: "Abrindo o Aurora World…" });
+  } else if (value === "open cineray" || value === "abrir cineray") {
     open("cineray");
     lines.value.push({ type: "output", text: "Abrindo o CineRay…" });
   } else if (commands[value]) {

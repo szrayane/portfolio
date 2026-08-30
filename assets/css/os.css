@@ -335,6 +335,17 @@
   box-shadow: 0 2px 0 rgba(0, 70, 160, 0.18);
 }
 
+.ios-app-icon--aurora {
+  background: linear-gradient(160deg, #ffb4d6 0%, #ff375f 48%, #7c1d6f 100%);
+}
+
+.ios-aurora-star {
+  color: #fff;
+  font-size: 22px;
+  line-height: 1;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
 .ios-app-icon--cineray {
   background: linear-gradient(160deg, #ff8ad8 0%, #bf5af2 48%, #5e5ce6 100%);
 }
