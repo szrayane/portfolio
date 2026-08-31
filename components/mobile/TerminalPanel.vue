@@ -18,7 +18,7 @@ ${personalInfo.title}
 ${personalInfo.summary}
 
 --- destaques ---
-Aurora World · CineRay no ar · PagBank Java · #ElasTech
+Aurora World · CineRay no ar · #ElasTech
 
 --- destaque ---
 ${aurora.name} · ${aurora.tagline}

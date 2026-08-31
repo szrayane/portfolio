@@ -34,22 +34,6 @@
     <section class="mt-20 text-left max-w-4xl mx-auto">
       <h2 class="text-xl md:text-2xl font-bold text-lightText dark:text-white mb-6">Experiência</h2>
 
-      <!-- Experiência PagBank -->
-      <div class="mb-6">
-        <div class="flex flex-col md:flex-row md:items-center md:justify-between">
-          <h3 class="text-xl md:text-2xl font-bold text-lightText dark:text-white">PagBank</h3>
-          <span class="text-lightText-subtle dark:text-gray-400 md:text-sm">Agosto de 2024 – Fevereiro de 2025</span>
-        </div>
-        <p class="mt-3 text-lightText dark:text-white text-xs md:text-sm">
-          Atuei como desenvolvedora back-end em Java, integrando APIs, otimizando performance e contribuindo com melhorias de acessibilidade e design responsivo.
-        </p>
-        <ul class="mt-3 text-lightText-subtle dark:text-gray-400 list-disc list-inside space-y-1 text-xs md:text-sm">
-          <li>Implementei testes unitários e revisões de código para manter a qualidade.</li>
-          <li>Participei de sprints ágeis e colaborei com times multidisciplinares.</li>
-          <li>Melhorei o desempenho do app e reduzi o tempo de carregamento otimizando arquivos.</li>
-        </ul>
-      </div>
-
       <div class="mb-6">
         <div class="flex flex-col md:flex-row md:items-center md:justify-between">
           <h3 class="text-xl md:text-2xl font-bold text-lightText dark:text-white">Bootcamp Java</h3>

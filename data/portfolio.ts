@@ -76,9 +76,9 @@ export const stats = [
     detail: "Platformer 2D · jogo no ar",
   },
   {
-    label: "Experiência",
-    value: "PagBank",
-    detail: "Java · 08/2024 – 02/2025",
+    label: "Formação",
+    value: "SENAC",
+    detail: "ADS · desde 08/2023",
   },
   {
     label: "Idiomas",
@@ -119,13 +119,6 @@ export const highlights = [
     tint: "#BF5AF2",
   },
   {
-    title: "PagBank",
-    place: "Programa prático · 08/2024 – 02/2025",
-    detail: "APIs REST com Java e Spring Boot, JUnit, Mockito e integração com APIs externas em time ágil.",
-    icon: "lucide:building-2",
-    tint: "#0A84FF",
-  },
-  {
     title: "Bootcamp #ElasTech",
     place: "Sistema de abertura de chamados",
     detail: "Back-end com autenticação, autorização, validação, testes e Swagger/OpenAPI.",
@@ -151,19 +144,6 @@ export const skillCategories = [
 ];
 
 export const experience = [
-  {
-    company: "PagBank",
-    role: "Programa Prático de Desenvolvimento",
-    stack: "Java · Spring Boot · APIs REST · JUnit · Mockito",
-    period: "08/2024 – 02/2025",
-    current: false,
-    highlights: [
-      "Desenvolvimento e manutenção de APIs REST com Java e Spring Boot.",
-      "Testes unitários com JUnit e Mockito para manter a qualidade.",
-      "Integração com APIs externas e melhoria de aplicações existentes.",
-      "Git, colaboração em equipe e entrega ágil.",
-    ],
-  },
   {
     company: "Bootcamp #ElasTech",
     role: "Sistema de Abertura de Chamados",
@@ -338,7 +318,7 @@ export const aboutCopy = {
   subheading: "Back-end primeiro, cabeça de produto, sistemas de verdade.",
   paragraphs: [
     "Sou estudante de Análise e Desenvolvimento de Sistemas no SENAC (desde 08/2023) e gosto de resolver problemas concretos: APIs, consistência de dados e fluxos que as pessoas realmente usam.",
-    "No PagBank trabalhei com back-end em Java, integração de APIs, testes e entrega ágil. No bootcamp #ElasTech fiz um sistema de chamados com autenticação e Swagger. No Mac do portfólio o destaque é o Aurora World, um platformer 2D original. O CineRay continua como produto: ingressos com reserva de assento e QR criptografado.",
+    "No bootcamp #ElasTech fiz um sistema de chamados com autenticação e Swagger. No Mac do portfólio o destaque é o Aurora World, um platformer 2D original. O CineRay continua como produto: ingressos com reserva de assento e QR criptografado.",
   ],
   fit: "Melhor encaixe: times de back-end ou full stack em que eu possa cuidar de APIs, dados e o caminho da ideia até o produto funcionando.",
 };
