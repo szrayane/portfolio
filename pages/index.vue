@@ -23,10 +23,11 @@ useSeoMeta({
     "Portfólio interativo no estilo macOS. Destaque: Aurora World, platformer 2D original. Também o CineRay, plataforma de ingressos de cinema.",
 });
 
-const isMobile = ref(false);
+const mobileQuery = "(max-width: 767px), (hover: none) and (pointer: coarse)";
+const isMobile = ref(import.meta.client ? window.matchMedia(mobileQuery).matches : false);
 
 onMounted(() => {
-  const media = window.matchMedia("(max-width: 767px)");
+  const media = window.matchMedia(mobileQuery);
   const update = () => {
     isMobile.value = media.matches;
   };

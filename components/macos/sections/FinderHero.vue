@@ -70,7 +70,7 @@
           <button
             type="button"
             class="flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-white/10"
-            @click="openChat"
+            @click="$emit('openChat')"
           >
             Perguntar à assistente
             <Icon name="lucide:message-circle" class="h-4 w-4" />
@@ -89,10 +89,4 @@ defineEmits<{
   openCineray: [];
   openChat: [];
 }>();
-
-const { open } = useWindows();
-
-const openChat = () => {
-  open("chat");
-};
 </script>
