@@ -54,5 +54,5 @@
 <script setup lang="ts">
 import { aboutCopy, skillCategories, stats } from "~/data/portfolio";
 
-const skills = skillCategories.flatMap((category) => category.items);
+const skills = [...new Set(skillCategories.flatMap((category) => category.items))];
 </script>

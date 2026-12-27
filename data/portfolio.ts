@@ -1,10 +1,10 @@
 export const personalInfo = {
   name: "Rayane Souza",
   fullName: "Rayane Silva de Souza",
-  title: "Desenvolvedora Full Stack",
-  subtitle: "Java · Spring Boot · Node.js · React",
+  title: "Desenvolvedora iOS",
+  subtitle: "Swift · SwiftUI · Xcode",
   summary:
-    "Desenvolvedora full stack com experiência prática em APIs REST e aplicações web. Trabalha com Java, Spring Boot, Node.js, React, testes automatizados, integração de APIs, autenticação, bancos relacionais, Docker e Git.",
+    "Sou desenvolvedora iOS na Kotai (09/2026 – atual), atuando no desenvolvimento de aplicativos iOS com Swift e SwiftUI. Também possuo experiência prática com APIs REST, Java, Spring Boot, Node.js, React, testes, bancos de dados relacionais, Docker e Git.",
   location: "São Paulo, Brasil",
   email: "rayhsdsouza@gmail.com",
   site: "https://rayanesouza.vercel.app",
@@ -12,7 +12,7 @@ export const personalInfo = {
   linkedin: "https://www.linkedin.com/in/rayane-souza-dev/",
   avatar: "https://github.com/szrayane.png",
   resume: "/curriculo.pdf",
-  now: "Aberta a estágios e vagas júnior de back-end.",
+  now: "Trabalho desenvolvendo aplicativo iOS na Kotai.",
   languages: "Português (nativo) · Inglês (intermediário)",
 };
 
@@ -20,8 +20,8 @@ export const education = [
   {
     title: "Análise e Desenvolvimento de Sistemas",
     place: "SENAC",
-    period: "Desde 08/2023",
-    detail: "Graduação em andamento.",
+    period: "08/2023 - 06/2026",
+    detail: "Sou formada em Análise e Desenvolvimento de Sistemas desde junho de 2026.",
   },
   {
     title: "Inglês",
@@ -67,8 +67,8 @@ export const auroraWorlds = [
 export const stats = [
   {
     label: "Foco",
-    value: "Back-end",
-    detail: "Java, Spring Boot, APIs e bancos de dados",
+    value: "iOS",
+    detail: "Swift, SwiftUI e apps nativos",
   },
   {
     label: "Destaque",
@@ -78,7 +78,7 @@ export const stats = [
   {
     label: "Formação",
     value: "SENAC",
-    detail: "ADS · desde 08/2023",
+    detail: "ADS · formada em 06/2026",
   },
   {
     label: "Idiomas",
@@ -88,6 +88,9 @@ export const stats = [
 ];
 
 export const languageTags = [
+  { label: "Swift", color: "#F05138" },
+  { label: "SwiftUI", color: "#0A84FF" },
+  { label: "Xcode", color: "#147EFB" },
   { label: "Java", color: "#FF9500" },
   { label: "JavaScript", color: "#FFCC00" },
   { label: "TypeScript", color: "#007AFF" },
@@ -102,6 +105,13 @@ export const languageTags = [
 ];
 
 export const highlights = [
+  {
+    title: "Kotai",
+    place: "Desenvolvedora iOS · 09/2026 - momento",
+    detail: "Trabalho desenvolvendo aplicativo iOS com Swift e SwiftUI.",
+    icon: "lucide:smartphone",
+    tint: "#0A84FF",
+  },
   {
     title: "Aurora World",
     place: "Platformer 2D original · Vue · Canvas",
@@ -136,14 +146,26 @@ export const highlights = [
 ];
 
 export const skillCategories = [
-  { name: "Linguagens", items: ["Java", "JavaScript", "TypeScript", "Python", "SQL", "C#"] },
+  { name: "iOS", items: ["Swift", "SwiftUI", "Xcode", "Swift Package Manager", "XCTest"] },
+  { name: "Linguagens", items: ["Swift", "Java", "JavaScript", "TypeScript", "Python", "SQL", "C#"] },
   { name: "Back-end", items: ["Spring Boot", "Node.js", "Express", "APIs REST", "Autenticação"] },
   { name: "Front-end", items: ["React", "Vue", "Nuxt", "TypeScript"] },
-  { name: "Dados e testes", items: ["PostgreSQL", "MySQL", "SQLite", "JUnit", "Mockito", "Jest"] },
-  { name: "Ferramentas", items: ["Git", "GitHub", "Docker", "Postman", "Swagger"] },
+  { name: "Dados e testes", items: ["PostgreSQL", "MySQL", "SQLite", "JUnit", "Mockito", "Jest", "XCTest"] },
+  { name: "Ferramentas", items: ["Xcode", "Git", "GitHub", "Docker", "Postman", "Swagger"] },
 ];
 
 export const experience = [
+  {
+    company: "Kotai",
+    role: "Desenvolvedora iOS",
+    stack: "Swift · SwiftUI · Xcode",
+    period: "09/2026 - momento",
+    current: true,
+    highlights: [
+      "Trabalho desenvolvendo aplicativo iOS com Swift e SwiftUI.",
+      "Cuido da interface nativa, dos componentes reutilizáveis e do fluxo de telas no Xcode.",
+    ],
+  },
   {
     company: "Bootcamp #ElasTech",
     role: "Sistema de Abertura de Chamados",
@@ -267,15 +289,6 @@ export const projects: PortfolioProject[] = [
     featured: false,
   },
   {
-    name: "Amigo Secreto",
-    tagline: "Sorteio de amigo secreto",
-    description: "App simples para sortear nomes de amigo secreto.",
-    tech: ["JavaScript"],
-    github: "https://github.com/szrayane/amigo-secreto",
-    stats: "Lógica de sorteio",
-    featured: false,
-  },
-  {
     name: "Jogo do Número Secreto",
     tagline: "Jogo de adivinhação",
     description: "Jogo de adivinhar o número, feito em JavaScript.",
@@ -315,10 +328,10 @@ export function getProject(name: string) {
 
 export const aboutCopy = {
   heading: "Como eu trabalho.",
-  subheading: "Back-end primeiro, cabeça de produto, sistemas de verdade.",
+  subheading: "iOS no dia a dia, com cabeça de produto e sistemas de verdade.",
   paragraphs: [
-    "Sou estudante de Análise e Desenvolvimento de Sistemas no SENAC (desde 08/2023) e gosto de resolver problemas concretos: APIs, consistência de dados e fluxos que as pessoas realmente usam.",
-    "No bootcamp #ElasTech fiz um sistema de chamados com autenticação e Swagger. No Mac do portfólio o destaque é o Aurora World, um platformer 2D original. O CineRay continua como produto: ingressos com reserva de assento e QR criptografado.",
+    "Sou desenvolvedora iOS na Kotai (09/2026 – atual), atuando no desenvolvimento de aplicativos iOS com Swift e SwiftUI. Também possuo experiência prática com APIs REST, Java, Spring Boot, Node.js, React, testes, bancos de dados relacionais, Docker e Git.",
+    "No trabalho, desenvolvo aplicativo iOS com Swift e SwiftUI. No bootcamp #ElasTech fiz um sistema de chamados com autenticação e Swagger. No Mac do portfólio o destaque é o Aurora World, um platformer 2D original. O CineRay continua como produto: ingressos com reserva de assento e QR criptografado.",
   ],
-  fit: "Melhor encaixe: times de back-end ou full stack em que eu possa cuidar de APIs, dados e o caminho da ideia até o produto funcionando.",
+  fit: "Melhor encaixe: times de iOS ou produto em que eu possa cuidar da experiência no app, do Swift e SwiftUI até a entrega.",
 };

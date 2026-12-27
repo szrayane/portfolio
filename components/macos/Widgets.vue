@@ -18,7 +18,7 @@
 
     <div class="liquid-glass rounded-2xl p-4">
       <p class="text-[11px] uppercase tracking-wide text-emerald-300">Situação</p>
-      <p class="mt-1 text-sm font-semibold text-white">Aberta a oportunidades</p>
+      <p class="mt-1 text-sm font-semibold text-white">Na Kotai</p>
       <p class="mt-1 text-[12px] leading-relaxed text-white/55">
         {{ personalInfo.now }}
       </p>

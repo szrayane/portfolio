@@ -1,6 +1,14 @@
 export default defineNuxtConfig({
   compatibilityDate: '2024-04-03',
   devtools: { enabled: false },
+  routeRules: {
+    '/articles': { redirect: '/' },
+    '/articles/**': { redirect: '/' },
+    '/lab': { redirect: '/' },
+    '/projects': { redirect: '/' },
+    '/bookmarks': { redirect: '/' },
+    '/whats-in-my-bag': { redirect: '/' },
+  },
 
   modules: [
     '@nuxt/ui',
@@ -39,7 +47,7 @@ export default defineNuxtConfig({
       meta: [
         {
           name: "viewport",
-          content: "width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1",
+          content: "width=device-width, initial-scale=1, viewport-fit=cover",
         },
         { name: "apple-mobile-web-app-capable", content: "yes" },
         { name: "apple-mobile-web-app-status-bar-style", content: "black-translucent" },

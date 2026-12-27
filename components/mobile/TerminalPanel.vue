@@ -18,7 +18,7 @@ ${personalInfo.title}
 ${personalInfo.summary}
 
 --- destaques ---
-Aurora World · CineRay no ar · #ElasTech
+Kotai · Aurora World · CineRay no ar · #ElasTech
 
 --- destaque ---
 ${aurora.name} · ${aurora.tagline}

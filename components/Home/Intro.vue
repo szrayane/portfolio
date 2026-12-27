@@ -20,7 +20,7 @@
 
     <!-- Descrição compacta com espaçamento -->
     <p class="text-lightText dark:text-white text-xs md:text-sm mt-4">
-      Sou estudante de Análise e Desenvolvimento de Sistemas, apaixonada por tecnologia e por resolver problemas 💻✨.
+      Sou formada em Análise e Desenvolvimento de Sistemas no SENAC desde junho de 2026, apaixonada por tecnologia e por resolver problemas 💻✨.
       Fiz um bootcamp intensivo focado em Java, com projetos reais usando Spring Boot, APIs REST, testes unitários e integração com banco de dados.
     </p>
 
