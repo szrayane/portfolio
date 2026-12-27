@@ -5,7 +5,7 @@
         Vamos conversar.
       </h2>
       <p class="mt-2 text-sm text-white/50">
-        Desenvolvedora iOS na Kotai. Dá para falar por e-mail, GitHub ou LinkedIn.
+        Trabalho desenvolvendo aplicativo iOS na Kotai. Dá para falar por e-mail, GitHub ou LinkedIn.
       </p>
     </div>
 

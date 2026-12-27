@@ -4,7 +4,7 @@ export const personalInfo = {
   title: "Desenvolvedora iOS",
   subtitle: "Swift · SwiftUI · Xcode",
   summary:
-    "Desenvolvedora iOS na Kotai desde setembro de 2026. Trabalho com Swift e SwiftUI no desenvolvimento de apps, e trago experiência prática em APIs REST, Java, Spring Boot, Node.js, React, testes, bancos relacionais, Docker e Git.",
+    "Sou desenvolvedora iOS na Kotai desde setembro de 2026. Trabalho desenvolvendo aplicativo iOS com Swift e SwiftUI, e trago experiência prática em APIs REST, Java, Spring Boot, Node.js, React, testes, bancos relacionais, Docker e Git.",
   location: "São Paulo, Brasil",
   email: "rayhsdsouza@gmail.com",
   site: "https://rayanesouza.vercel.app",
@@ -12,7 +12,7 @@ export const personalInfo = {
   linkedin: "https://www.linkedin.com/in/rayane-souza-dev/",
   avatar: "https://github.com/szrayane.png",
   resume: "/curriculo.pdf",
-  now: "Desenvolvedora iOS na Kotai desde setembro de 2026.",
+  now: "Trabalho desenvolvendo aplicativo iOS na Kotai.",
   languages: "Português (nativo) · Inglês (intermediário)",
 };
 
@@ -20,8 +20,8 @@ export const education = [
   {
     title: "Análise e Desenvolvimento de Sistemas",
     place: "SENAC",
-    period: "Desde 08/2023",
-    detail: "Graduação em andamento.",
+    period: "08/2023 - 07/2026",
+    detail: "Sou formada em Análise e Desenvolvimento de Sistemas desde julho de 2026.",
   },
   {
     title: "Inglês",
@@ -78,7 +78,7 @@ export const stats = [
   {
     label: "Formação",
     value: "SENAC",
-    detail: "ADS · desde 08/2023",
+    detail: "ADS · formada em 07/2026",
   },
   {
     label: "Idiomas",
@@ -107,8 +107,8 @@ export const languageTags = [
 export const highlights = [
   {
     title: "Kotai",
-    place: "Desenvolvedora iOS · desde 09/2026",
-    detail: "Desenvolvimento de apps iOS com Swift e SwiftUI.",
+    place: "Desenvolvedora iOS · 09/2026 - momento",
+    detail: "Trabalho desenvolvendo aplicativo iOS com Swift e SwiftUI.",
     icon: "lucide:smartphone",
     tint: "#0A84FF",
   },
@@ -159,11 +159,11 @@ export const experience = [
     company: "Kotai",
     role: "Desenvolvedora iOS",
     stack: "Swift · SwiftUI · Xcode",
-    period: "Desde 09/2026",
+    period: "09/2026 - momento",
     current: true,
     highlights: [
-      "Desenvolvimento de apps iOS com Swift e SwiftUI.",
-      "Interface nativa, componentes reutilizáveis e fluxo de telas no Xcode.",
+      "Trabalho desenvolvendo aplicativo iOS com Swift e SwiftUI.",
+      "Cuido da interface nativa, dos componentes reutilizáveis e do fluxo de telas no Xcode.",
     ],
   },
   {
@@ -330,8 +330,8 @@ export const aboutCopy = {
   heading: "Como eu trabalho.",
   subheading: "iOS no dia a dia, com cabeça de produto e sistemas de verdade.",
   paragraphs: [
-    "Sou desenvolvedora iOS na Kotai desde setembro de 2026 e estudante de Análise e Desenvolvimento de Sistemas no SENAC (desde 08/2023). Gosto de resolver problemas concretos: apps nativos, APIs e fluxos que as pessoas realmente usam.",
-    "No trabalho, desenvolvo apps iOS com Swift e SwiftUI. No bootcamp #ElasTech fiz um sistema de chamados com autenticação e Swagger. No Mac do portfólio o destaque é o Aurora World, um platformer 2D original. O CineRay continua como produto: ingressos com reserva de assento e QR criptografado.",
+    "Sou formada em Análise e Desenvolvimento de Sistemas no SENAC desde julho de 2026 e trabalho como desenvolvedora iOS na Kotai. Gosto de resolver problemas concretos: aplicativos nativos, APIs e fluxos que as pessoas realmente usam.",
+    "No trabalho, desenvolvo aplicativo iOS com Swift e SwiftUI. No bootcamp #ElasTech fiz um sistema de chamados com autenticação e Swagger. No Mac do portfólio o destaque é o Aurora World, um platformer 2D original. O CineRay continua como produto: ingressos com reserva de assento e QR criptografado.",
   ],
   fit: "Melhor encaixe: times de iOS ou produto em que eu possa cuidar da experiência no app, do Swift e SwiftUI até a entrega.",
 };

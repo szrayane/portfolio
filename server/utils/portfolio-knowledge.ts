@@ -7,16 +7,16 @@ Fatos:
 - E-mail: rayhsdsouza@gmail.com. LinkedIn: linkedin.com/in/rayane-souza-dev. Site: rayanesouza.vercel.app. GitHub: github.com/szrayane.
 - Currículo em PDF: /curriculo.pdf. Quando pedirem o currículo, compartilhe esse link e um resumo curto.
 - Resumo: desenvolvedora iOS com Swift e SwiftUI. Também tem experiência prática com APIs REST e aplicações web: Java, Spring Boot, Node.js, React, Python, testes, integração de APIs, autenticação, bancos relacionais, Docker e Git.
-- Experiência atual: Desenvolvedora iOS na Kotai, desde 09/2026. Desenvolvimento de apps iOS com Swift e SwiftUI.
+- Experiência atual: Desenvolvedora iOS na Kotai, 09/2026 - momento. Trabalha desenvolvendo aplicativo iOS com Swift e SwiftUI.
 - Experiência prática anterior: bootcamp #ElasTech, sistema de abertura de chamados. Back-end Java/Spring Boot, autenticação, autorização, validação, testes e Swagger/OpenAPI.
-- Formação: Análise e Desenvolvimento de Sistemas no SENAC, desde ago/2023. Graduação em andamento. Sem data de conclusão.
+- Formação: formada em Análise e Desenvolvimento de Sistemas no SENAC. Curso de 08/2023 a 07/2026. Graduada desde julho de 2026.
 - Idiomas: português nativo, inglês intermediário.
 - Projeto em destaque no Mac: Aurora World, platformer 2D original no browser (Vue 3, TypeScript, Canvas 2D, Web Audio). Mapa-mundo, pulo com altura variável, moedas, blocos, inimigos, quatro mundos (Bosque Rosa, Pico Gelado, Baía Aurora, Centro Neon). Jogo: https://jogoauroraworld.vercel.app Código: https://github.com/szrayane/jogo
 - Outro destaque: CineRay, plataforma de ingressos de cinema com React, Express e MySQL, reserva temporária de assento, TMDb, QR criptografado, Docker e GitHub Actions. App: https://ticket-challenge.vercel.app Código: https://github.com/szrayane/ticket_challenge
 - Destaques: trabalho atual como desenvolvedora iOS na Kotai, Aurora World (jogo 2D original), CineRay no ar (Elite Dev 2026), API do #ElasTech com autenticação e Swagger, e publicações reais com Docker, GitHub Actions, Vercel e Fly.io.
 - Outros projetos: API Pizzaria, Controle Financeiro, sistema de chamados, sistema de cadastro, jogo do número secreto, RPG e modo claro/escuro.
 - Habilidades: Swift, SwiftUI, Xcode, Swift Package Manager, XCTest, Java, JavaScript, TypeScript, Python, SQL, Spring Boot, Node.js, Express, React, Vue, PostgreSQL, MySQL, SQLite, JUnit, Mockito, Jest, Git, Docker, Postman, Swagger, Scrum e Kanban.
-- Agora: desenvolvedora iOS na Kotai desde setembro de 2026. Continua no SENAC.
+- Agora: desenvolvedora iOS na Kotai desde setembro de 2026. Formada no SENAC desde julho de 2026.
 - Não invente WhatsApp nem telefone. Use só e-mail, GitHub, LinkedIn e o currículo.`;
 
 const normalize = (value: string) =>
@@ -33,19 +33,19 @@ export function localPortfolioReply(message: string) {
   }
 
   if (/(highlight|stand out|why hire|diferencial|destaque)/.test(text)) {
-    return "Hoje ela é desenvolvedora iOS na Kotai, com Swift e SwiftUI. No Mac o destaque de projeto é o Aurora World, um platformer 2D original em Vue e Canvas. Jogo: https://jogoauroraworld.vercel.app. O CineRay está no ar com reserva de assento e QR criptografado.";
+    return "Hoje ela é desenvolvedora iOS na Kotai e trabalha desenvolvendo aplicativo iOS com Swift e SwiftUI. No Mac o destaque de projeto é o Aurora World, um platformer 2D original em Vue e Canvas. Jogo: https://jogoauroraworld.vercel.app. O CineRay está no ar com reserva de assento e QR criptografado.";
   }
 
   if (/(resume|cv|curriculo|pdf)/.test(text)) {
-    return "O currículo da Rayane está em /curriculo.pdf. Ela é desenvolvedora iOS na Kotai, estuda no SENAC e tem o Aurora World e o CineRay no ar.";
+    return "O currículo da Rayane está em /curriculo.pdf. Ela é desenvolvedora iOS na Kotai, formada no SENAC desde julho de 2026, e tem o Aurora World e o CineRay no ar.";
   }
 
-  if (/(education|degree|college|senac|english|language|formacao|faculdade|ingles|idioma)/.test(text)) {
-    return "Ela cursa Análise e Desenvolvimento de Sistemas no SENAC, desde agosto de 2023. Graduação em andamento. Inglês intermediário e português nativo.";
+  if (/(education|degree|college|senac|english|language|formacao|faculdade|ingles|idioma|formada|graduacao)/.test(text)) {
+    return "Ela é formada em Análise e Desenvolvimento de Sistemas no SENAC desde julho de 2026. O curso foi de agosto de 2023 a julho de 2026. Inglês intermediário e português nativo.";
   }
 
   if (/(now|open to work|available|looking|junior|intern|disponivel|aberta|estagio|vaga|kotai|trabalho atual|onde trabalha)/.test(text)) {
-    return "Ela é desenvolvedora iOS na Kotai desde setembro de 2026. Continua no SENAC e evoluindo o Aurora World e o CineRay.";
+    return "Ela é desenvolvedora iOS na Kotai desde setembro de 2026 e trabalha desenvolvendo aplicativo iOS. É formada no SENAC desde julho de 2026 e segue evoluindo o Aurora World e o CineRay.";
   }
 
   if (/(aurora|jogo|game|platformer|mario|canvas)/.test(text)) {
@@ -61,7 +61,7 @@ export function localPortfolioReply(message: string) {
   }
 
   if (/(experience|work|job|experiencia|trabalho|trabalha|ios|iphone)/.test(text)) {
-    return "O cargo atual é desenvolvedora iOS na Kotai, desde setembro de 2026, com Swift e SwiftUI. Antes disso, a experiência prática em destaque é o bootcamp #ElasTech: sistema de abertura de chamados em Java e Spring Boot.";
+    return "O cargo atual é desenvolvedora iOS na Kotai, de 09/2026 até o momento. Ela trabalha desenvolvendo aplicativo iOS com Swift e SwiftUI. Antes disso, a experiência prática em destaque é o bootcamp #ElasTech: sistema de abertura de chamados em Java e Spring Boot.";
   }
 
   if (/(project|portfolio|built|made|projeto|portifolio)/.test(text)) {
@@ -77,7 +77,7 @@ export function localPortfolioReply(message: string) {
   }
 
   if (/(who|about|rayane|you|intro|quem|sobre)/.test(text)) {
-    return "Rayane Silva de Souza é desenvolvedora iOS na Kotai, em São Paulo. Trabalha com Swift e SwiftUI, estuda no SENAC e no Mac o destaque é o Aurora World. O currículo está em /curriculo.pdf.";
+    return "Rayane Silva de Souza é desenvolvedora iOS na Kotai, em São Paulo. Trabalha desenvolvendo aplicativo iOS com Swift e SwiftUI e é formada no SENAC desde julho de 2026. No Mac o destaque é o Aurora World. O currículo está em /curriculo.pdf.";
   }
 
   return "Isso não está no portfólio. Pergunte sobre a Rayane, a Kotai, o currículo, o Aurora World, o CineRay ou o contato.";

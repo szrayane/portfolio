@@ -14,7 +14,10 @@
         <div class="flex flex-wrap items-start justify-between gap-3">
           <div>
             <div class="flex flex-wrap items-center gap-2">
-              <h3 class="text-xl font-semibold text-white">{{ job.company }}</h3>
+              <h3 class="text-xl font-semibold text-white">
+                {{ job.company }}
+                <span class="font-normal text-white/40"> · {{ job.period }}</span>
+              </h3>
               <span
                 v-if="job.current"
                 class="rounded-full bg-cyan-400/15 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-cyan-300"
@@ -24,7 +27,6 @@
             </div>
             <p class="mt-1 text-sm text-white/70">{{ job.role }}</p>
           </div>
-          <p class="text-xs text-white/40">{{ job.period }}</p>
         </div>
         <ul class="mt-4 space-y-2">
           <li
