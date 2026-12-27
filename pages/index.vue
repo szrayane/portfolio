@@ -20,7 +20,7 @@ definePageMeta({
 useSeoMeta({
   title: "Rayane Souza — Portfólio",
   description:
-    "Portfólio interativo no estilo macOS. Destaque: Aurora World, platformer 2D original. Também o CineRay, plataforma de ingressos de cinema.",
+    "Portfólio de Rayane Souza, desenvolvedora iOS na Kotai. Swift, SwiftUI, Aurora World e CineRay.",
 });
 
 const mobileQuery = "(max-width: 767px), (hover: none) and (pointer: coarse)";

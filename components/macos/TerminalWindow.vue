@@ -53,7 +53,7 @@
 </template>
 
 <script setup lang="ts">
-import { additionalProjects, experience, highlights, personalInfo, projects } from "~/data/portfolio";
+import { additionalProjects, experience, highlights, personalInfo, projects, skillCategories } from "~/data/portfolio";
 
 const { windows, close, minimize, maximize, focus, open, move } = useWindows();
 
@@ -126,8 +126,10 @@ const commands: Record<string, () => string> = {
       project.stats,
     ].join("\n");
   },
-  habilidades: () => "Java · Spring Boot · C# · Python · SQL · MySQL · Git · Docker · React · Vue",
-  skills: () => "Java · Spring Boot · C# · Python · SQL · MySQL · Git · Docker · React · Vue",
+  habilidades: () =>
+    skillCategories.map((category) => `${category.name}: ${category.items.join(", ")}`).join("\n"),
+  skills: () =>
+    skillCategories.map((category) => `${category.name}: ${category.items.join(", ")}`).join("\n"),
   contato: () =>
     `GitHub   ${personalInfo.github}\nLinkedIn ${personalInfo.linkedin}`,
   contact: () =>

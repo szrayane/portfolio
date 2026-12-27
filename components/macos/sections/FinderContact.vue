@@ -2,10 +2,10 @@
   <section id="finder-contact" class="scroll-mt-4 pb-8">
     <div class="mb-8 text-center">
       <h2 class="text-3xl font-bold tracking-tight text-white">
-        Vamos construir o próximo sistema.
+        Vamos conversar.
       </h2>
       <p class="mt-2 text-sm text-white/50">
-        Aberta a oportunidades de back-end e full stack — estágios, vagas júnior e times de produto.
+        Desenvolvedora iOS na Kotai. Dá para falar por e-mail, GitHub ou LinkedIn.
       </p>
     </div>
 

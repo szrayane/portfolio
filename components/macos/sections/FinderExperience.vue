@@ -2,7 +2,7 @@
   <section id="finder-experience" class="scroll-mt-4">
     <div class="mb-8">
       <h2 class="text-3xl font-bold tracking-tight text-white">Experiência.</h2>
-      <p class="mt-2 text-sm text-white/50">O que ela entregou na prática</p>
+      <p class="mt-2 text-sm text-white/50">O que eu entreguei na prática</p>
     </div>
 
     <ol class="space-y-8">
