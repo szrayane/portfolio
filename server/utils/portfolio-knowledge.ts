@@ -9,14 +9,14 @@ Fatos:
 - Resumo: desenvolvedora iOS com Swift e SwiftUI. Também tem experiência prática com APIs REST e aplicações web: Java, Spring Boot, Node.js, React, Python, testes, integração de APIs, autenticação, bancos relacionais, Docker e Git.
 - Experiência atual: Desenvolvedora iOS na Kotai, 09/2026 - momento. Trabalha desenvolvendo aplicativo iOS com Swift e SwiftUI.
 - Experiência prática anterior: bootcamp #ElasTech, sistema de abertura de chamados. Back-end Java/Spring Boot, autenticação, autorização, validação, testes e Swagger/OpenAPI.
-- Formação: formada em Análise e Desenvolvimento de Sistemas no SENAC. Curso de 08/2023 a 07/2026. Graduada desde julho de 2026.
+- Formação: formada em Análise e Desenvolvimento de Sistemas no SENAC. Curso de 08/2023 a 06/2026. Graduada desde junho de 2026.
 - Idiomas: português nativo, inglês intermediário.
 - Projeto em destaque no Mac: Aurora World, platformer 2D original no browser (Vue 3, TypeScript, Canvas 2D, Web Audio). Mapa-mundo, pulo com altura variável, moedas, blocos, inimigos, quatro mundos (Bosque Rosa, Pico Gelado, Baía Aurora, Centro Neon). Jogo: https://jogoauroraworld.vercel.app Código: https://github.com/szrayane/jogo
 - Outro destaque: CineRay, plataforma de ingressos de cinema com React, Express e MySQL, reserva temporária de assento, TMDb, QR criptografado, Docker e GitHub Actions. App: https://ticket-challenge.vercel.app Código: https://github.com/szrayane/ticket_challenge
 - Destaques: trabalho atual como desenvolvedora iOS na Kotai, Aurora World (jogo 2D original), CineRay no ar (Elite Dev 2026), API do #ElasTech com autenticação e Swagger, e publicações reais com Docker, GitHub Actions, Vercel e Fly.io.
 - Outros projetos: API Pizzaria, Controle Financeiro, sistema de chamados, sistema de cadastro, jogo do número secreto, RPG e modo claro/escuro.
 - Habilidades: Swift, SwiftUI, Xcode, Swift Package Manager, XCTest, Java, JavaScript, TypeScript, Python, SQL, Spring Boot, Node.js, Express, React, Vue, PostgreSQL, MySQL, SQLite, JUnit, Mockito, Jest, Git, Docker, Postman, Swagger, Scrum e Kanban.
-- Agora: desenvolvedora iOS na Kotai desde setembro de 2026. Formada no SENAC desde julho de 2026.
+- Agora: desenvolvedora iOS na Kotai desde setembro de 2026. Formada no SENAC desde junho de 2026.
 - Não invente WhatsApp nem telefone. Use só e-mail, GitHub, LinkedIn e o currículo.`;
 
 const normalize = (value: string) =>
@@ -37,15 +37,15 @@ export function localPortfolioReply(message: string) {
   }
 
   if (/(resume|cv|curriculo|pdf)/.test(text)) {
-    return "O currículo da Rayane está em /curriculo.pdf. Ela é desenvolvedora iOS na Kotai, formada no SENAC desde julho de 2026, e tem o Aurora World e o CineRay no ar.";
+    return "O currículo da Rayane está em /curriculo.pdf. Ela é desenvolvedora iOS na Kotai, formada no SENAC desde junho de 2026, e tem o Aurora World e o CineRay no ar.";
   }
 
   if (/(education|degree|college|senac|english|language|formacao|faculdade|ingles|idioma|formada|graduacao)/.test(text)) {
-    return "Ela é formada em Análise e Desenvolvimento de Sistemas no SENAC desde julho de 2026. O curso foi de agosto de 2023 a julho de 2026. Inglês intermediário e português nativo.";
+    return "Ela é formada em Análise e Desenvolvimento de Sistemas no SENAC desde junho de 2026. O curso foi de agosto de 2023 a junho de 2026. Inglês intermediário e português nativo.";
   }
 
   if (/(now|open to work|available|looking|junior|intern|disponivel|aberta|estagio|vaga|kotai|trabalho atual|onde trabalha)/.test(text)) {
-    return "Ela é desenvolvedora iOS na Kotai desde setembro de 2026 e trabalha desenvolvendo aplicativo iOS. É formada no SENAC desde julho de 2026 e segue evoluindo o Aurora World e o CineRay.";
+    return "Ela é desenvolvedora iOS na Kotai desde setembro de 2026 e trabalha desenvolvendo aplicativo iOS. É formada no SENAC desde junho de 2026 e segue evoluindo o Aurora World e o CineRay.";
   }
 
   if (/(aurora|jogo|game|platformer|mario|canvas)/.test(text)) {
@@ -77,7 +77,7 @@ export function localPortfolioReply(message: string) {
   }
 
   if (/(who|about|rayane|you|intro|quem|sobre)/.test(text)) {
-    return "Rayane Silva de Souza é desenvolvedora iOS na Kotai, em São Paulo. Trabalha desenvolvendo aplicativo iOS com Swift e SwiftUI e é formada no SENAC desde julho de 2026. No Mac o destaque é o Aurora World. O currículo está em /curriculo.pdf.";
+    return "Rayane Silva de Souza é desenvolvedora iOS na Kotai, em São Paulo. Trabalha desenvolvendo aplicativo iOS com Swift e SwiftUI e é formada no SENAC desde junho de 2026. No Mac o destaque é o Aurora World. O currículo está em /curriculo.pdf.";
   }
 
   return "Isso não está no portfólio. Pergunte sobre a Rayane, a Kotai, o currículo, o Aurora World, o CineRay ou o contato.";
