@@ -4,7 +4,7 @@ export const personalInfo = {
   title: "Desenvolvedora iOS",
   subtitle: "Swift · SwiftUI · Xcode",
   summary:
-    "Sou desenvolvedora iOS na Kotai 09/2026 - momento. Trabalho desenvolvendo aplicativo iOS com Swift e SwiftUI, e trago experiência prática em APIs REST, Java, Spring Boot, Node.js, React, testes, bancos relacionais, Docker e Git.",
+    "Sou desenvolvedora iOS na Kotai (09/2026 – atual), atuando no desenvolvimento de aplicativos iOS com Swift e SwiftUI. Também possuo experiência prática com APIs REST, Java, Spring Boot, Node.js, React, testes, bancos de dados relacionais, Docker e Git.",
   location: "São Paulo, Brasil",
   email: "rayhsdsouza@gmail.com",
   site: "https://rayanesouza.vercel.app",
@@ -330,7 +330,7 @@ export const aboutCopy = {
   heading: "Como eu trabalho.",
   subheading: "iOS no dia a dia, com cabeça de produto e sistemas de verdade.",
   paragraphs: [
-    "Sou desenvolvedora iOS na Kotai 09/2026 - momento. Trabalho desenvolvendo aplicativo iOS com Swift e SwiftUI, e trago experiência prática em APIs REST, Java, Spring Boot, Node.js, React, testes, bancos relacionais, Docker e Git.",
+    "Sou desenvolvedora iOS na Kotai (09/2026 – atual), atuando no desenvolvimento de aplicativos iOS com Swift e SwiftUI. Também possuo experiência prática com APIs REST, Java, Spring Boot, Node.js, React, testes, bancos de dados relacionais, Docker e Git.",
     "No trabalho, desenvolvo aplicativo iOS com Swift e SwiftUI. No bootcamp #ElasTech fiz um sistema de chamados com autenticação e Swagger. No Mac do portfólio o destaque é o Aurora World, um platformer 2D original. O CineRay continua como produto: ingressos com reserva de assento e QR criptografado.",
   ],
   fit: "Melhor encaixe: times de iOS ou produto em que eu possa cuidar da experiência no app, do Swift e SwiftUI até a entrega.",
