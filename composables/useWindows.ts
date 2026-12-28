@@ -16,9 +16,23 @@ const DEFAULT_SIZES: Record<WindowId, { w: number; h: number }> = {
   aurora: { w: 980, h: 700 },
   cineray: { w: 920, h: 640 },
   chat: { w: 400, h: 520 },
-  resume: { w: 760, h: 640 },
+  resume: { w: 1120, h: 840 },
   mail: { w: 520, h: 480 },
 };
+
+const RESUME_TOP = 32;
+const RESUME_DOCK_GAP = 88;
+
+function resumeFrame(vw: number, vh: number) {
+  const maxW = Math.max(320, vw - 24);
+  const maxH = Math.max(320, vh - RESUME_TOP - 72);
+  const w = Math.min(maxW, Math.max(320, vw - 80));
+  const h = Math.min(maxH, Math.max(320, vh - RESUME_TOP - RESUME_DOCK_GAP));
+  return {
+    position: { x: Math.max(12, (vw - w) / 2), y: RESUME_TOP },
+    size: { w, h },
+  };
+}
 
 const MAXIMIZE_PADDING = 4;
 
@@ -104,7 +118,9 @@ export function useWindows() {
     windows.aurora.position = { x: Math.max(24, vw * 0.08), y: vh * 0.08 };
     windows.cineray.position = { x: Math.max(24, vw * 0.1), y: vh * 0.1 };
     windows.chat.position = { x: Math.max(24, vw - 420), y: vh * 0.12 };
-    windows.resume.position = { x: Math.max(40, vw * 0.18), y: 44 };
+    const resume = resumeFrame(vw, vh);
+    windows.resume.position = resume.position;
+    windows.resume.size = resume.size;
     windows.mail.position = { x: Math.max(48, vw * 0.28), y: vh * 0.14 };
     laidOut = true;
   };
