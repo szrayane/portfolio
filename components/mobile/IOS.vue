@@ -19,6 +19,9 @@
         <div v-if="open === 'aurora'" class="h-full min-h-0 overflow-hidden">
           <MobileAuroraPanel />
         </div>
+        <div v-else-if="open === 'resume'" class="flex h-full min-h-0 flex-col overflow-hidden px-3 pb-8 pt-3">
+          <MobileResumePanel />
+        </div>
         <div v-else class="h-full overflow-y-auto px-5 pb-10 pt-4">
           <MacosSectionsFinderHero
             v-if="open === 'portfolio'"
@@ -40,7 +43,6 @@
           <div v-else-if="open === 'chat'" class="h-full min-h-[420px] overflow-hidden rounded-[22px]">
             <ChatChatPanel />
           </div>
-          <MobileResumePanel v-else-if="open === 'resume'" />
           <MobileMailPanel v-else-if="open === 'mail'" />
         </div>
       </MobileIOSAppFrame>
