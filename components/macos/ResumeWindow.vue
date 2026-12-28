@@ -52,7 +52,7 @@ import { personalInfo } from "~/data/portfolio";
 
 const { windows, close, minimize, maximize, focus, move } = useWindows();
 
-const pdfSrc = `${personalInfo.resume}#navpanes=0&view=FitH`;
+const pdfSrc = `${personalInfo.resume}#navpanes=0&zoom=110`;
 
 const drag = useWindowDrag(
   () => windows.resume.position,
